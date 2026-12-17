@@ -399,7 +399,7 @@ png = (b"\x89PNG\r\n\x1a\n"
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "."
 os.makedirs(out_dir, exist_ok=True)
-out_path = os.path.join(out_dir, "robot-baking-bread.png")
+out_path = os.path.join(out_dir, "entry.png")
 with open(out_path, "wb") as f:
     f.write(png)
 print(out_path)
